@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}My Site{% endblock %}</title>
+    <style>
+    body{
+    padding:0;
+    margin:0;}
+    div{
+    background-color:navy;
+    display:flex;
+    justify-content:space-between;
+    }
+    a{
+    color:white;
+    text-decoration:none;
+    cursor:pointer;
+    padding: 18px 40px;}
+
+    a:hover{
+    color:black;
+    background-color:white;}
+
+</style>
+</head>
+<body>
+<nav>
+    <div>
+        <a href="/add">Add Student Results</a>
+        <a href="/view">View Results</a>
+        <a href="/update">Update Results</a>
+        <a href="/delete">Delete Results</a>
+    </div>
+</nav>
+{%block content%}
+{% endblock %}
+</body>
+</html>

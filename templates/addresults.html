@@ -1,0 +1,26 @@
+{%extends 'base.html'%}
+{%block content%}
+<center>
+  <form method="post" style="border:2px solid black;padding: 20px;">
+    {%csrf_token%}
+    <label>Student Name: </label>
+    <input type="text" name="sname">
+    <br><br>
+    <label>Maths: </label>
+    <input type="number" name="maths">
+    <br><br>
+    <label>Science: </label>
+    <input type="number" name="science">
+    <br><br>
+    <label>Social: </label>
+    <input type="number" name="social">
+    <br><br>
+    <label>English: </label>
+    <input type="number" name="english">
+    <br><br>
+    <input type="submit" value="Submit">
+    <br>
+  </form>
+  {{msg}}
+</center>
+{%endblock%}

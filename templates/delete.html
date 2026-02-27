@@ -1,0 +1,14 @@
+{%extends 'base.html'%}
+{%block content%}
+<center>
+    <form method="post">
+        {%csrf_token%}
+        <label for="sname">Student Name</label>
+        <br>
+        <input type="text" name="sname" id="sname">
+        <br><br>
+        <input type="submit" value="DELETE">
+    </form>
+    {{msg}}
+</center>
+{%endblock%}

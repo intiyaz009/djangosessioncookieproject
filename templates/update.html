@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block content %}
+<center>
+    <form method="post" style="border:2px solid black; padding: 40px;">
+        {%csrf_token%}
+        <table border="2">
+            <tr>
+                <td colspan="2" style="text-align:center;">Student Name</td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:center;">
+                    <input type="text" name="sname">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:center;">Results</td>
+            </tr>
+            <tr>
+                <td>Maths</td>
+                <td><input type="number" name="maths"></td>
+            </tr>
+            <tr>
+                <td>Science</td>
+                <td><input type="number" name="science"></td>
+            </tr>
+            <tr>
+                <td>Social</td>
+                <td><input type="number" name="social"></td>
+            </tr>
+            <tr>
+                <td>English</td>
+                <td><input type="number" name="english"></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:center;"><input type="submit" value="Update"></td>
+            </tr>
+        </table>
+    </form>
+    {{msg}}
+</center>
+{%endblock%}
